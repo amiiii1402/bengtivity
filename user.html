@@ -1,28 +1,132 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BENGTIVITY | User Demo</title>
-<style>
-:root{--navy:#142b4a;--gold:#f5c542;--bg:#f2f5f9;--ink:#1b2e4b;--muted:#718198;--line:#e0e7ef}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px Inter,"Segoe UI",Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}header{height:72px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{height:100%;width:min(1360px,94%);margin:auto;display:flex;align-items:center;gap:30px}.logo img{width:185px;max-height:44px;object-fit:contain;object-position:left}.navlinks{display:flex;gap:30px;margin:auto}.navlinks button{background:none;border:0;color:#687992;font-weight:700;padding:26px 0;position:relative}.navlinks button.active{color:var(--navy)}.navlinks button.active:after{content:"";position:absolute;bottom:16px;left:0;right:0;height:3px;background:var(--gold);border-radius:4px}.right{display:flex;align-items:center;gap:13px}.icon{border:1px solid var(--line);background:#f8fafc;border-radius:10px;width:37px;height:37px;color:var(--navy)}.avatar{background:var(--navy);color:white;border-radius:50%;width:37px;height:37px;display:grid;place-items:center;font-weight:800}.user strong{display:block;font-size:12px}.user small{color:var(--muted);font-size:10px}.main{width:min(1360px,94%);margin:auto;padding:30px 0 45px}.page{display:none}.page.active{display:block}.hello{display:flex;justify-content:space-between;gap:20px;margin-bottom:22px}.hello h1{font-size:25px;margin:0 0 8px;letter-spacing:-.5px}.hello p,.subtitle{margin:0;color:var(--muted);font-size:12px}.demo-date{font-size:11px;color:var(--muted)}.hero{background:linear-gradient(110deg,#142b4a,#1e426c);border-radius:18px;padding:28px 32px;color:white;display:grid;grid-template-columns:1fr .8fr;gap:25px;align-items:center;overflow:hidden;position:relative}.hero:after{content:"B";position:absolute;right:6%;top:-50px;font-size:270px;color:#ffffff08;font-weight:900}.tag{background:#fff1bf;color:#6c5200;border-radius:99px;padding:7px 11px;font-size:10px;font-weight:800}.hero h2{font-size:29px;line-height:1.15;margin:17px 0 10px}.hero p{color:#d4e0ee;font-size:12px;line-height:1.7;max-width:490px}.btn{border:0;border-radius:10px;padding:12px 16px;font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:10px}.gold{background:var(--gold);color:var(--navy)}.blue{background:var(--navy);color:white}.white{background:white;color:var(--navy);border:1px solid var(--line)}.visual{height:150px;border-radius:14px;background:linear-gradient(135deg,#dbe7f1,#a7c0d8);display:grid;place-items:center;position:relative}.visual b{font-size:75px;z-index:1}.visual:before{content:"";position:absolute;width:135px;height:135px;border-radius:50%;background:var(--gold);right:15%;top:6px}.visual span{position:absolute;bottom:12px;left:12px;background:#ffffffd9;padding:7px 10px;border-radius:8px;font-size:10px;font-weight:700;color:var(--navy)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 28px}.stat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px;display:flex;gap:12px;align-items:center}.emoji{width:40px;height:40px;background:#eaf0f6;border-radius:11px;display:grid;place-items:center;font-size:19px}.stat strong{font-size:20px;display:block}.stat small{color:var(--muted);font-size:10px}.grid{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:20px}.head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.head h2{font-size:18px;margin:0}.head p{font-size:11px;color:var(--muted);margin:5px 0}.link{border:0;background:none;color:var(--navy);font-weight:800;font-size:11px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #142b4a12}.cover{height:120px;padding:15px;color:white;background:linear-gradient(120deg,#142b4a,#294f79);position:relative;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.cover:after{content:"";position:absolute;right:-18px;bottom:-40px;width:130px;height:130px;border-radius:50%;background:#f5c54236}.cover small{font-size:8px;opacity:.8;text-transform:uppercase}.cover h3{font-size:14px;line-height:1.2;margin:0;max-width:78%;z-index:1}.cover span{position:absolute;right:13px;top:28px;font-size:36px}.goldcover{background:linear-gradient(120deg,#263e60,#d2a12b)}.teal{background:linear-gradient(120deg,#173f58,#72aab2)}.purple{background:linear-gradient(120deg,#3b3b68,#a8a7df)}.lightcover{background:linear-gradient(120deg,#e4edf5,#90abc7);color:var(--navy)}.body{padding:13px}.badge{font-size:9px;font-weight:800;background:#eaf0f6;padding:5px 8px;border-radius:5px;color:#4c6582}.badge.sch{background:#fff4d4;color:#896900}.badge.sem{background:#e7f4ef;color:#28775d}.body h3{font-size:12px;line-height:1.4;margin:10px 0;min-height:34px}.meta{font-size:10px;color:var(--muted);margin:8px 0}.deadline{border-top:1px solid var(--line);padding-top:10px;font-size:9px;color:#53647a}.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px;margin-bottom:14px}.box h3{font-size:14px;margin:0 0 6px}.box p{font-size:10px;color:var(--muted);margin:0 0 12px}.popular{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.popular:last-child{border:0}.rank{font-size:18px;font-weight:900;color:#8292a7}.popular b{font-size:10px;display:block}.popular small{font-size:9px;color:var(--muted)}.title h1{font-size:27px;margin:0 0 7px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.search{display:flex;gap:10px;flex:1;min-width:220px}.search input{flex:1;min-width:0;border:1px solid var(--line);background:white;border-radius:10px;padding:12px}.filter{background:white;border:1px solid var(--line);border-radius:99px;padding:10px 14px;font-size:10px;font-weight:800;color:#61728a}.filter.active{background:var(--navy);color:white}.listing{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.detailgrid{display:grid;grid-template-columns:1fr 300px;gap:18px}.panel{background:white;border:1px solid var(--line);border-radius:15px;padding:22px}.panel h1{font-size:25px;margin:0 0 8px}.panel p{font-size:12px;line-height:1.8;color:#64758a}.banner{background:linear-gradient(110deg,#142b4a,#2a5079);color:white;border-radius:12px;padding:25px;margin:18px 0;font-size:24px;font-weight:900}.info{padding:12px 0;border-bottom:1px solid var(--line);font-size:11px}.info small{display:block;color:var(--muted);margin-bottom:5px}.side .btn{width:100%;justify-content:center;margin-top:10px}.saved{display:grid;grid-template-columns:130px 1fr auto;gap:14px;align-items:center;background:white;border:1px solid var(--line);padding:12px;border-radius:13px;margin-top:12px}.saved .cover{height:80px;border-radius:8px}.saved h3{font-size:13px;margin:0 0 8px}.formlayout,.profilelayout{display:grid;grid-template-columns:260px 1fr;gap:18px}.form{background:white;border:1px solid var(--line);border-radius:15px;padding:22px}.form h2{margin:0 0 7px;font-size:18px}.form p{font-size:11px;color:var(--muted)}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label{display:block;font-size:10px;font-weight:800;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:#f9fbfd;border-radius:9px;padding:11px}.field.full{grid-column:1/-1}.field textarea{min-height:80px}.formactions{display:flex;justify-content:flex-end;gap:10px;margin-top:17px}.profile{background:white;border:1px solid var(--line);border-radius:15px;padding:20px;text-align:center}.profile .bannermini{height:65px;background:var(--navy);border-radius:9px}.bigavatar{width:68px;height:68px;border-radius:50%;background:var(--navy);color:white;border:5px solid white;margin:-32px auto 10px;display:grid;place-items:center;font-size:23px;font-weight:900}.profile h2{font-size:16px;margin:0 0 5px}.profile p{font-size:11px;line-height:1.7;color:var(--muted)}.profile .btn{width:100%;justify-content:center;margin-top:8px}.toast{display:none;position:fixed;right:20px;bottom:20px;background:var(--navy);color:white;padding:14px 18px;border-radius:11px;font-size:12px;z-index:20;max-width:320px}.toast.show{display:block}footer{background:white;border-top:1px solid var(--line);padding:17px 3%;display:flex;justify-content:space-between;color:var(--muted);font-size:10px}
-@media(max-width:950px){.grid{grid-template-columns:1fr}.nav{gap:15px}.logo img{width:145px}.navlinks{gap:15px}.cards,.listing{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){header{height:auto}.nav{flex-wrap:wrap;padding:10px 0}.logo img{width:140px}.right{margin-left:auto}.user{display:none}.navlinks{order:3;width:100%;justify-content:space-around;border-top:1px solid var(--line)}.navlinks button{padding:12px 0}.navlinks button.active:after{bottom:5px}.main{padding-top:20px}.hello h1{font-size:21px}.demo-date{display:none}.hero{grid-template-columns:1fr;padding:22px}.hero h2{font-size:25px}.visual{height:120px}.cards,.listing{grid-template-columns:1fr}.detailgrid,.formlayout,.profilelayout{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.saved{grid-template-columns:85px 1fr}.saved .cover{height:65px}.saved .actions{grid-column:1/-1;display:flex;gap:8px}footer{flex-direction:column;gap:8px}}
-</style></head><body>
-<header><div class="nav"><a class="logo" href="#" onclick="show('home');return false"><img src="assets/bengtivity-logo.png" alt="BENGTIVITY"></a><nav class="navlinks"><button class="active" data-nav="home" onclick="show('home')">Beranda</button><button data-nav="activities" onclick="show('activities')">Kegiatan</button><button data-nav="profile" onclick="show('profile')">Profil</button></nav><div class="right"><button class="icon" title="Favorit" onclick="show('favorites')">♡</button><button class="icon" title="Notifikasi" onclick="toast('Belum ada notifikasi baru.')">♧</button><div class="avatar">U</div><div class="user"><strong>Mahasiswa Demo</strong><small>Teknik Informatika</small></div></div></div></header>
-<main class="main">
-<section id="home" class="page active"><div class="hello"><div><h1>Halo, Mahasiswa Demo! Siap meraih peluang baru?</h1><p>Temukan informasi pilihan untuk mengembangkan potensi dan prestasimu.</p></div><span class="demo-date">Mode User Demo · BENGTIVITY</span></div><div class="hero"><div><span class="tag">SAATNYA UNTUK POTENSI</span><h2>BENGTIVITY<br>Mulai langkah hebatmu.</h2><p>Jelajahi lomba, seminar, dan beasiswa pilihan untukmu. Semua peluang mahasiswa dalam satu portal.</p><button class="btn gold" onclick="show('activities')">Jelajahi kegiatan →</button></div><div class="visual"><b>🎓</b><span>Satu portal, banyak kesempatan</span></div></div>
-<div class="stats"><div class="stat"><div class="emoji">🏆</div><div><strong>12</strong><small>Peluang lomba</small></div></div><div class="stat"><div class="emoji">🎙</div><div><strong>8</strong><small>Kegiatan seminar</small></div></div><div class="stat"><div class="emoji">🎓</div><div><strong>5</strong><small>Program beasiswa</small></div></div><div class="stat"><div class="emoji">👥</div><div><strong>7</strong><small>Kegiatan mahasiswa</small></div></div></div><div class="grid"><div><div class="head"><div><h2>Kegiatan terbaru</h2><p>Informasi pilihan yang baru ditambahkan</p></div><button class="link" onclick="show('activities')">Lihat semua →</button></div><div class="cards" id="homecards"></div></div><aside><div class="box"><h3>Sedang populer</h3><p>Peluang yang banyak dilihat</p><div class="popular"><span class="rank">01</span><div><b>Kompetisi Desain UI/UX</b><small>Lomba · 24 Nov 2026</small></div></div><div class="popular"><span class="rank">02</span><div><b>Lomba Inovasi Teknologi</b><small>Lomba · 24 Nov 2026</small></div></div><div class="popular"><span class="rank">03</span><div><b>Seminar Nasional TI</b><small>Seminar · 23 Nov 2026</small></div></div></div><div class="box"><h3>Tips BENGTIVITY</h3><p>Cek sumber resmi, persyaratan, dan batas pendaftaran sebelum mendaftar.</p></div></aside></div></section>
-<section id="activities" class="page"><div class="title"><h1>Temukan peluangmu berikutnya</h1><p class="subtitle">Eksplorasi kegiatan yang sesuai dengan minat dan tujuanmu.</p></div><div class="toolbar"><div class="search"><input id="q" placeholder="Cari kegiatan, penyelenggara, atau kata kunci..." oninput="render()"><button class="btn blue" onclick="render()">Cari kegiatan</button></div></div><div class="toolbar"><button class="filter active" onclick="filter('Semua',this)">Semua kegiatan</button><button class="filter" onclick="filter('Lomba',this)">Lomba</button><button class="filter" onclick="filter('Seminar',this)">Seminar</button><button class="filter" onclick="filter('Beasiswa',this)">Beasiswa</button><button class="filter" onclick="filter('Kegiatan Mahasiswa',this)">Kegiatan Mahasiswa</button></div><p id="count" class="subtitle"></p><div id="list" class="listing"></div></section>
-<section id="detail" class="page"><div class="detailgrid"><article class="panel"><p>← <button class="link" onclick="show('activities')">Kegiatan</button> / Detail kegiatan</p><h1 id="dtitle"></h1><p id="dlead"></p><div class="banner" id="dbanner"></div><h3>Tentang kegiatan</h3><p id="ddesc"></p><h3>Persyaratan peserta</h3><p>Mahasiswa aktif Politeknik Negeri Bengkalis. Siapkan dokumen sesuai ketentuan penyelenggara, pastikan karya orisinal, dan periksa informasi resmi sebelum mendaftar.</p></article><aside class="panel side"><span class="badge" id="dtype"></span><h3 style="margin-top:14px">Informasi kegiatan</h3><div class="info"><small>Penyelenggara</small><b id="dorg"></b></div><div class="info"><small>Jadwal</small><b id="ddate"></b></div><div class="info"><small>Batas pendaftaran</small><b id="ddeadline"></b></div><button class="btn gold" onclick="show('register')">Daftar sekarang ↗</button><button class="btn white" onclick="favorite()">♡ Simpan ke favorit</button></aside></div></section>
-<section id="favorites" class="page"><div class="title"><h1>Favorit saya</h1><p class="subtitle">Peluang pilihanmu tersimpan rapi dalam satu tempat.</p></div><div class="box" id="favintro"></div><div id="favlist"></div></section>
-<section id="register" class="page"><div class="title"><h1>Form pendaftaran kegiatan</h1><p class="subtitle">Lengkapi informasi di bawah untuk simulasi pendaftaran.</p></div><div class="formlayout"><aside class="box"><span class="badge" id="rtype">Lomba</span><h3 id="rtitle" style="margin-top:12px">Kegiatan pilihan</h3><p>Batas pendaftaran: <b id="rdeadline"></b><br>Biaya: Gratis · Demo</p></aside><form class="form" onsubmit="submitDemo(event)"><h2>Informasi pendaftar</h2><p>Data contoh, tidak dikirim ke server.</p><div class="fields"><div class="field"><label>Nama mahasiswa</label><input required value="Mahasiswa Demo"></div><div class="field"><label>NIM</label><input required value="DEMO2026"></div><div class="field"><label>Email</label><input type="email" required value="demo@mahasiswa.polbeng.ac.id"></div><div class="field"><label>Program studi</label><select><option>D3 Teknik Informatika</option><option>Program studi lainnya</option></select></div><div class="field"><label>Angkatan</label><select><option>2024</option><option>2025</option><option>2026</option></select></div><div class="field"><label>Judul karya / ide</label><input placeholder="Opsional"></div><div class="field full"><label>Ringkasan</label><textarea placeholder="Jelaskan ide secara singkat"></textarea></div></div><label style="display:flex;gap:8px;font-size:10px;color:var(--muted);margin-top:15px"><input type="checkbox" required> Saya memahami bahwa ini hanya simulasi demo.</label><div class="formactions"><button class="btn white" type="button" onclick="show('detail')">Batal</button><button class="btn gold" type="submit">Kirim pendaftaran →</button></div></form></div></section>
-<section id="profile" class="page"><div class="title"><h1>Profil mahasiswa</h1><p class="subtitle">Kelola informasi profil demo.</p></div><div class="profilelayout"><aside class="profile"><div class="bannermini"></div><div class="bigavatar">U</div><h2 id="pname">Mahasiswa Demo</h2><p>NIM DEMO2026<br>Politeknik Negeri Bengkalis<br>D3 Teknik Informatika</p><button class="btn white" onclick="show('favorites')">♡ Kegiatan favorit</button></aside><form class="form" onsubmit="saveProfile(event)"><h2>Edit profil</h2><p>Profil contoh untuk mencoba antarmuka user.</p><div class="fields"><div class="field"><label>Nama mahasiswa</label><input id="name" value="Mahasiswa Demo" required></div><div class="field"><label>NIM</label><input value="DEMO2026" disabled></div><div class="field"><label>Email</label><input type="email" value="demo@mahasiswa.polbeng.ac.id"></div><div class="field"><label>Username</label><input value="userdemo" disabled></div></div><div class="formactions"><button class="btn gold" type="submit">Simpan perubahan</button></div></form></div></section>
-</main><footer><span>© 2026 BENGTIVITY · Politeknik Negeri Bengkalis</span><span>Pusat peluang, ruang berkembang.</span></footer><div class="toast" id="toast"></div>
-<script>
-const data=[{id:1,t:"Lomba Inovasi Teknologi Mahasiswa",type:"Lomba",date:"28 November 2026",dead:"24 November 2026",org:"Politeknik Negeri Bengkalis",lead:"Wujudkan ide inovatif menjadi solusi yang berdampak.",desc:"Ajang kompetisi mahasiswa untuk mengembangkan inovasi teknologi yang menjawab tantangan kampus, industri, dan masyarakat. Presentasikan ide, bangun prototipe, dan berkolaborasi bersama tim.",sym:"💡",c:""},{id:2,t:"Seminar Nasional Teknologi Informasi",type:"Seminar",date:"25 November 2026",dead:"23 November 2026",org:"Politeknik Negeri Bengkalis",lead:"Perluas wawasan teknologi dan tren digital terkini.",desc:"Seminar tentang perkembangan teknologi informasi, transformasi digital, dan peluang karier bidang teknologi.",sym:"⚙️",c:"teal"},{id:3,t:"Beasiswa Prestasi Mahasiswa 2026",type:"Beasiswa",date:"1–15 Desember 2026",dead:"30 November 2026",org:"Politeknik Negeri Bengkalis",lead:"Dukungan bagi mahasiswa berprestasi dan bersemangat belajar.",desc:"Program beasiswa untuk mahasiswa yang memenuhi persyaratan akademik dan administrasi penyelenggara.",sym:"🎓",c:"goldcover"},{id:4,t:"Kompetisi Desain UI/UX",type:"Lomba",date:"30 November 2026",dead:"24 November 2026",org:"Himpunan Mahasiswa Teknik Informatika",lead:"Rancang pengalaman digital yang mudah digunakan.",desc:"Kompetisi desain antarmahasiswa untuk menghasilkan solusi antarmuka yang bermanfaat, intuitif, dan menarik.",sym:"🎨",c:"purple"},{id:5,t:"Seminar Karier dan Industri Digital",type:"Seminar",date:"5 Desember 2026",dead:"2 Desember 2026",org:"Politeknik Negeri Bengkalis",lead:"Kenali kebutuhan industri dan persiapkan kariermu.",desc:"Sesi berbagi bersama praktisi untuk mengenal kompetensi, peluang magang, dan jalur karier industri digital.",sym:"💼",c:"teal"},{id:6,t:"Pekan Kreativitas Mahasiswa Polbeng",type:"Kegiatan Mahasiswa",date:"8 Desember 2026",dead:"4 Desember 2026",org:"BEM Politeknik Negeri Bengkalis",lead:"Temukan ruang untuk berkarya dan berkolaborasi.",desc:"Kegiatan mahasiswa untuk menampilkan kreativitas, karya, dan kolaborasi lintas program studi.",sym:"👥",c:"lightcover"}];let current=1,cat="Semua",favs=new Set([3]);
-function card(a){return `<article class="card" onclick="detail(${a.id})"><div class="cover ${a.c}"><small>Politeknik Negeri Bengkalis · 2026</small><span>${a.sym}</span><h3>${a.t.toUpperCase()}</h3></div><div class="body"><span class="badge ${a.type==='Beasiswa'?'sch':a.type==='Seminar'?'sem':''}">${a.type}</span><h3>${a.t}</h3><div class="meta">▣ ${a.date}</div><div class="deadline">Batas daftar: <b>${a.dead}</b>　→</div></div></article>`}
-function render(){let q=(document.getElementById('q')?.value||'').toLowerCase(),items=data.filter(a=>(cat==='Semua'||a.type===cat)&&(a.t+' '+a.org+' '+a.type).toLowerCase().includes(q));document.getElementById('list').innerHTML=items.length?items.map(card).join(''):'<div class="box">Tidak ada kegiatan yang cocok.</div>';document.getElementById('count').textContent=`Menampilkan ${items.length} dari ${data.length} kegiatan demo`}
-function filter(c,b){cat=c;document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');render()}
-function show(id){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===id||(id==='favorites'&&b.dataset.nav==='activities')));if(id==='activities')render();if(id==='favorites')renderFav();window.scrollTo({top:0,behavior:'smooth'})}
-function detail(id){current=id;let a=data.find(x=>x.id===id);const vals={dtitle:a.t,dlead:a.lead,ddesc:a.desc,dtype:a.type,dorg:a.org,ddate:a.date,ddeadline:a.dead,dbanner:a.t.toUpperCase(),rtitle:a.t,rtype:a.type,rdeadline:a.dead};for(let k in vals)document.getElementById(k).textContent=vals[k];show('detail')}
-function favorite(){if(favs.has(current)){favs.delete(current);toast('Dihapus dari favorit.')}else{favs.add(current);toast('Disimpan ke favorit.')}renderFav()}
-function renderFav(){let arr=data.filter(a=>favs.has(a.id));document.getElementById('favintro').innerHTML=`<b>${arr.length} kegiatan tersimpan</b><p style="margin:6px 0 12px">Simpan peluang pilihanmu, lalu cek tenggat sebelum mendaftar.</p><button class="btn blue" onclick="show('activities')">Jelajahi kegiatan →</button>`;document.getElementById('favlist').innerHTML=arr.length?arr.map(a=>`<div class="saved"><div class="cover ${a.c}"><small>${a.type}</small><h3>${a.t}</h3></div><div><h3>${a.t}</h3><p class="subtitle">Batas daftar: ${a.dead}</p></div><div class="actions"><button class="btn blue" onclick="detail(${a.id})">Lihat detail</button><button class="link" onclick="current=${a.id};favorite()">Hapus favorit</button></div></div>`).join(''):'<div class="box">Belum ada favorit. Jelajahi kegiatan dan simpan peluang yang kamu minati.</div>'}
-function submitDemo(e){e.preventDefault();toast('Pendaftaran demo disimulasikan. Data tidak dikirim ke server.');show('activities')}
-function saveProfile(e){e.preventDefault();let n=document.getElementById('name').value;document.getElementById('pname').textContent=n;document.querySelector('.user strong').textContent=n;document.querySelector('.hello h1').textContent='Halo, '+n+'! Siap meraih peluang baru?';toast('Profil demo diperbarui.')}
-let timer;function toast(m){let t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>t.classList.remove('show'),3000)}document.getElementById('homecards').innerHTML=data.slice(0,3).map(card).join('');render();
-</script></body></html>
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Dashboard demo BENGTIVITY untuk menemukan kegiatan mahasiswa.">
+  <title>Dashboard Mahasiswa — BENGTIVITY</title>
+  <link rel="icon" href="./bengtivity-logo.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="dashboard-page">
+  <aside class="sidebar">
+    <a class="brand sidebar-brand" href="./index.html">
+      <img src="./bengtivity-logo.png" alt="Logo BENGTIVITY" class="brand-logo">
+      <span class="brand-name">BENGTIVITY</span>
+    </a>
+    <div class="sidebar-label">MENU UTAMA</div>
+    <nav class="side-nav">
+      <button class="side-link active" data-view="home"><span>⌂</span> Beranda</button>
+      <button class="side-link" data-view="activities"><span>▦</span> Daftar Kegiatan</button>
+      <button class="side-link" data-view="favorites"><span>♡</span> Favorit <span class="side-count" id="favoriteCount">0</span></button>
+      <button class="side-link" data-view="registrations"><span>✓</span> Pendaftaran</button>
+      <button class="side-link" data-view="profile"><span>♙</span> Profil Mahasiswa</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="sidebar-help">
+        <span>✦</span><strong>Jangan lewatkan peluang!</strong>
+        <p>Periksa kegiatan terbaru secara berkala.</p>
+      </div>
+      <a class="side-back" href="./index.html">← Kembali ke halaman utama</a>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <header class="dashboard-header">
+      <div class="mobile-brand">
+        <img src="./bengtivity-logo.png" alt="Logo BENGTIVITY">
+        <strong>BENGTIVITY</strong>
+      </div>
+      <div class="header-title">
+        <span class="eyebrow">DASHBOARD MAHASISWA</span>
+        <h1 id="pageTitle">Beranda</h1>
+      </div>
+      <div class="student-chip">
+        <span class="student-avatar">M</span>
+        <span><strong>Mahasiswa Demo</strong><small>Mahasiswa Polbeng</small></span>
+      </div>
+    </header>
+
+    <section class="dashboard-view" id="view-home">
+      <div class="welcome-banner">
+        <div>
+          <span class="banner-label">SELAMAT DATANG DI BENGTIVITY</span>
+          <h2>Temukan peluang,<br>kembangkan potensimu.</h2>
+          <p>Informasi beasiswa, lomba, dan seminar mahasiswa dalam satu tempat.</p>
+          <button class="button button-light" data-goto="activities">Jelajahi kegiatan <span>→</span></button>
+        </div>
+        <div class="banner-art">
+          <div class="banner-orbit"></div><div class="banner-cap">🎓</div>
+          <span class="banner-spark spark-a">✦</span><span class="banner-spark spark-b">✳</span>
+        </div>
+      </div>
+
+      <div class="quick-stats">
+        <article><span class="stat-icon stat-blue">▦</span><div><small>Kegiatan tersedia</small><strong id="statActivities">6</strong></div></article>
+        <article><span class="stat-icon stat-pink">♡</span><div><small>Favorit saya</small><strong id="statFavorites">0</strong></div></article>
+        <article><span class="stat-icon stat-green">✓</span><div><small>Pendaftaran demo</small><strong id="statRegistrations">0</strong></div></article>
+      </div>
+
+      <div class="dashboard-section-head">
+        <div><span class="eyebrow">PILIHAN UNTUKMU</span><h2>Kegiatan terbaru</h2></div>
+        <button class="text-link" data-goto="activities">Lihat semua →</button>
+      </div>
+      <div class="activity-grid" id="homeActivities"></div>
+    </section>
+
+    <section class="dashboard-view hidden" id="view-activities">
+      <div class="dashboard-section-head">
+        <div><span class="eyebrow">TEMUKAN KESEMPATAN</span><h2>Daftar kegiatan</h2><p class="section-subtitle">Cari kegiatan yang sesuai dengan minatmu.</p></div>
+      </div>
+      <div class="filter-toolbar">
+        <label class="search-box"><span>⌕</span><input id="activitySearch" type="search" placeholder="Cari beasiswa, lomba, seminar..."></label>
+        <div class="filter-tabs" id="categoryFilters">
+          <button class="filter-tab active" data-category="semua">Semua</button>
+          <button class="filter-tab" data-category="beasiswa">Beasiswa</button>
+          <button class="filter-tab" data-category="lomba">Lomba</button>
+          <button class="filter-tab" data-category="seminar">Seminar</button>
+        </div>
+      </div>
+      <div class="activity-grid" id="allActivities"></div>
+    </section>
+
+    <section class="dashboard-view hidden" id="view-favorites">
+      <div class="dashboard-section-head">
+        <div><span class="eyebrow">DISIMPAN</span><h2>Kegiatan favorit</h2><p class="section-subtitle">Kegiatan yang kamu tandai.</p></div>
+      </div>
+      <div class="activity-grid" id="favoriteActivities"></div>
+    </section>
+
+    <section class="dashboard-view hidden" id="view-registrations">
+      <div class="dashboard-section-head">
+        <div><span class="eyebrow">RIWAYAT DEMO</span><h2>Pendaftaran saya</h2><p class="section-subtitle">Daftar kegiatan yang kamu isi melalui formulir demo.</p></div>
+      </div>
+      <div id="registrationList" class="registration-list"></div>
+    </section>
+
+    <section class="dashboard-view hidden" id="view-profile">
+      <div class="dashboard-section-head">
+        <div><span class="eyebrow">AKUN DEMO</span><h2>Profil mahasiswa</h2><p class="section-subtitle">Informasi profil untuk tampilan demonstrasi.</p></div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-large-avatar">M</div>
+        <div class="profile-fields">
+          <label>Nama mahasiswa<input value="Mahasiswa Demo" id="profileName"></label>
+          <label>Institusi<input value="Politeknik Negeri Bengkalis" readonly></label>
+          <label>Status akun<input value="Demo — tanpa login" readonly></label>
+          <button class="button button-primary" id="saveProfile">Simpan nama</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop hidden" id="activityModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="activity-modal">
+      <button class="modal-close" id="closeModal" aria-label="Tutup">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./script.js"></script>
+</body>
+</html>
